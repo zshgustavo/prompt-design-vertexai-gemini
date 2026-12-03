@@ -1,0 +1,6 @@
+google-cloud-core
+google-cloud-bigquery
+google-cloud-aiplatform
+shapely<2
+protobuf==3.19.3
+jupyter
